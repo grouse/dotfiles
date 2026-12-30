@@ -3,3 +3,4 @@ font-size = 13
 keybind = ctrl++=increase_font_size:1
 keybind = ctrl+-=decrease_font_size:1
 theme = light:Everforest Light Med,dark:Everforest Dark Hard
+mouse-scroll-multiplier = precision:0.1,discrete:3
